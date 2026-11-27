@@ -6,6 +6,10 @@ Commingled human remains are often encountered in archaeological and forensic co
 ## CoRA Ecosystem
 The CoRA Ecosystem is built on a flexible, extensible and modular architecture, allowing for new modules to be added. It provides for easy integration with the flexibility to add new applications based on the cora data and integration frameworks. Users will be able to easily access their data via the data integration API allowing for integrations with other external systems as well as use for advanced analytics modules based upon new research, tools and technologies.
 
+!!! tip
+
+    Listen to the author Dr. Sachin Pawaskar talk about CoRA and its features [Radio Podcast: Community Conversations - Sachin Pawaskar (CORA) 11-13-26](https://rtbs2.podbean.com/e/community-conversations-sachin-pawaskar-cora-11-13-26/) with host **Stephanie Patzer** which aired on 13th November 2026 on [Radio Talking Book Service](https://rtbs.org/) as part of the Veterans Day series. The [podcast](https://rtbs.org/ways-to-listen/podcasts.html) is about 30 minutes long and is a great way to learn about CoRA and its features.
+
 ## Getting Started
 The CoRA Ecosystem is designed to be easy to use and intuitive. The [getting started](./getting-started/index.md) page answers the “**why, where, and how**” questions that most users have when learning to use the CoRA platform. You’ll find lots of step-by-step instructions, screenshots, and examples. You’ll get an overview of the modules & resources that are available to you as you work on your Forensic Anthropology projects in CoRA. Finally, you’ll learn the concepts of the CoRA platform with it powerful configuration features, and establish best practices for project standards and requirements.
 
