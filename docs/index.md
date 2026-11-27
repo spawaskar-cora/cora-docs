@@ -6,6 +6,14 @@ Commingled human remains are often encountered in archaeological and forensic co
 ## CoRA Ecosystem
 The CoRA Ecosystem is built on a flexible, extensible and modular architecture, allowing for new modules to be added. It provides for easy integration with the flexibility to add new applications based on the cora data and integration frameworks. Users will be able to easily access their data via the data integration API allowing for integrations with other external systems as well as use for advanced analytics modules based upon new research, tools and technologies.
 
+## Getting Started
+The CoRA Ecosystem is designed to be easy to use and intuitive. The [getting started](./getting-started/index.md) page answers the “**why, where, and how**” questions that most users have when learning to use the CoRA platform. You’ll find lots of step-by-step instructions, screenshots, and examples. You’ll get an overview of the modules & resources that are available to you as you work on your Forensic Anthropology projects in CoRA. Finally, you’ll learn the concepts of the CoRA platform with it powerful configuration features, and establish best practices for project standards and requirements.
+
+!!! tip
+
+    CoRA can be used for inventorying assemblages of **single** or **commingled** human remains
+
+
 ## Security
 The CoRA Ecosystem is built with security in mind. The CoRA application and information systems meets the minimum requirements as outlined in the [DoDI 8582.01]( https://fas.org/irp/doddir/dod/i8582_01.pdf) and [NIST SP 800-171-r2](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-171r2.pdf) the authoritative source of the CUI security requirements. The security requirements in SP 800-171 Revision 2 are available in multiple data formats and are available to download at [NIST SP 800-171](https://csrc.nist.gov/publications/detail/sp/800-171/rev-2/final). 
 

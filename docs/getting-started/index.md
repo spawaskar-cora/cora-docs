@@ -26,6 +26,10 @@ If you are wondering what you need to install to start using CoRA for your foren
 ### How do I get started
 To get started with CoRA you can reach out to the **author Dr. Sachin Pawaskar** on this personal email **<sachinpawaskar@msn.com>** or his university email <spawaskar@unomaha.edu> with information about who you are? what is the project that you want to use CoRA for? who are you affiliated with? to start off with. Dr. Pawaskar with get back to you to get started the process of using CoRA for your project.
 
+!!! tip
+
+    Listen to the author Dr. Sachin Pawaskar talk about CoRA and its features [Radio Podcast: Community Conversations - Sachin Pawaskar (CORA) 11-13-26](https://rtbs2.podbean.com/e/community-conversations-sachin-pawaskar-cora-11-13-26/)] with host **Stephanie Patzer** which aired on 13th November 2026 on [Radio Talking Book Service](https://www.rtbspodcast.org/) as part of the Veterans Day series. The podcast is about 30 minutes long and is a great way to learn about CoRA and its features.
+
 ### Organizations, Users and Projects
 To **keep your data secure and organized**, the CoRA application is structured around the concept of organizations, users and projects. So, What does this mean for you? Well, it means your organization data is secured and no one from another organization can access your data, Only users within your organization can access your data. Data is typically organized by projects and only those users within your organization who have access to the project are allowed to access your project specific data.
 
